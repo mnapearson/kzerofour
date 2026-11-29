@@ -11,14 +11,13 @@ main{display:flex;flex-direction:column;align-items:center;justify-content:cente
 .lede{margin:0;text-align:center;font-weight:700;font-size:clamp(20px,2.6vw,32px);line-height:1.2;letter-spacing:-.01em;max-width:22em}
 .cta{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;justify-content:center;text-align:center}
 .btn{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;font-size:12px;line-height:16px;letter-spacing:.1em;text-transform:uppercase;padding:14px 22px}
-.btn:hover,.btn:focus-visible{background:var(--ink);color:#fff}
-.mail{font-weight:700}
-.mail:hover{background:var(--pink)}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding:18px 0 24px;border-top:1px solid var(--rule);font-size:11px;line-height:16px;letter-spacing:.1em;text-transform:uppercase}
-footer a:hover{background:var(--pink)}
-:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+footer{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px 24px;padding:20px 0 28px;border-top:1px solid var(--rule);font-size:11px;line-height:16px;letter-spacing:.1em;text-transform:uppercase}
+footer div{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+footer .legal{align-items:flex-end}
 footer .ig{text-transform:none;letter-spacing:.02em}
-.btn{border:0;cursor:pointer;font-family:inherit}
+footer a:hover{background:var(--pink)}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:#fff}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .bar a:hover{background:var(--pink)}
 main.doc{align-items:flex-start;justify-content:flex-start;gap:14px;width:100%;max-width:46em;margin:0 auto;padding:clamp(32px,6vw,72px) 0}
 .doc h1{margin:0 0 8px;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.01em}
@@ -27,13 +26,4 @@ main.doc{align-items:flex-start;justify-content:flex-start;gap:14px;width:100%;m
 .doc a{text-decoration:underline;text-underline-offset:2px}
 .doc .btn{text-decoration:none}
 .doc .meta{color:var(--muted)}
-#contact{width:min(100%,560px);scroll-margin-top:24px}
-#contact h2{margin:0 0 14px;font-size:11px;line-height:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--pink-deep)}
-#contact form{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-#contact label{display:flex;flex-direction:column;gap:6px;width:100%;font-size:11px;line-height:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--pink-deep)}
-#contact input,#contact textarea{width:100%;font:inherit;font-size:14px;line-height:21px;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--pink);border-radius:0;padding:10px 12px}
-#contact textarea{min-height:140px;resize:vertical}
-#contact .note{margin:0;font-size:11px;line-height:16px;color:var(--pink-deep)}
-#contact .note a{text-decoration:underline;text-underline-offset:2px}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (max-width:640px){.bar{flex-direction:column;gap:4px}.bar span:last-child{text-align:left}}
