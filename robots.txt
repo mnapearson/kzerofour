@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 Allow: /imprint.html
 Allow: /privacy.html
-Allow: /thanks.html
